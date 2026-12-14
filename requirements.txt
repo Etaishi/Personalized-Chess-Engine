@@ -1,0 +1,23 @@
+# Python 3.11 -- the interpreter the reported results were produced with, enforced by
+# src/__init__.py. (The vendored ALLIE falls back to typing_extensions on 3.10,
+# but only 3.11 is supported/tested.)
+# Install: pip install -r requirements.txt
+
+# Core
+torch>=2.1
+numpy
+# Verified working set: transformers 5.19 + peft 0.21 (a full fine-tune + eval run, CPU and GPU).
+# The caps only block the *next* breaking major — bump deliberately, then re-run the smoke test.
+transformers>=4.38,<6
+peft>=0.7,<1.0
+python-chess
+omegaconf
+datasets           # required by the vendored ALLIE (src/modeling/data.py)
+typing_extensions
+
+# Preprocessing (WP1: user PGN -> per-player JSONL)
+tqdm
+
+# Optional
+# wandb        # pretraining logging (src/modeling/trainer.py)
+# optimum      # BetterTransformer speed-up (optional, disabled for peft compatibility)

@@ -3,7 +3,7 @@
 Per-player fine-tuning of the [ALLIE](https://github.com/ippolito-cmu/allie) chess language
 model, plus an independent board-representation retrieval layer. Research code for a
 TÜBİTAK 2209/A project: modelling *individual* players — not average skill levels — from
-their own Lichess games.
+their own Lichess games. You can see the detailed results from ResultReport.pdf
 
 > ALLIE is a third-party dependency and is **not** distributed here. Clone it from upstream
 > (MIT, © 2024 Yiming Zhang); see [Attribution](#attribution).
